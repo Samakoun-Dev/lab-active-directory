@@ -4,6 +4,8 @@ Infrastructure Windows d'une petite entreprise fictive, entièrement virtualisé
 
 > **Projet personnel de laboratoire**, réalisé en décembre 2026 en complément de mon Bachelor 3 Administrateur Systèmes, Réseaux et Cybersécurité (IMIE Paris). Les utilisateurs sont fictifs.
 
+📄 **[Rapport complet du projet (PDF, 26 pages)](docs/rapport-lab-active-directory.pdf)** : architecture, mise en œuvre, sécurité, tests et dépannage.
+
 ![Architecture du lab](docs/architecture.svg)
 
 ## Ce que fait le lab
